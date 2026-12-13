@@ -1,0 +1,10 @@
+# Build output
+/gocker.exe
+/gocker
+*.exe
+*.test
+*.out
+
+# Scratch
+/tmp/
+/.gocker/
